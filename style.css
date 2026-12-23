@@ -1,18 +1,422 @@
 
+/* =========================================
+   GLOBAL VARIABLES
+   ========================================= */
+
+:root {
+    --text: #292929;
+    --muted: #666666;
+    --link: #315f90;
+    --border: #e2e2e2;
+    --background: #ffffff;
+    --page-width: 820px;
+}
+
+
+/* =========================================
+   BASE STYLING
+   ========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    font-family: Arial, sans-serif;
-    max-width: 900px;
-    margin: 80px auto;
-    padding: 0 25px;
-    background-color: white;
-    color: #222222;
+    font-family: -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    color: var(--text);
+    background: var(--background);
+    max-width: var(--page-width);
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+main {
+    padding-top: 45px;
 }
 
 h1 {
-    font-size: 42px;
+    font-size: 38px;
+    font-weight: 600;
+    letter-spacing: -1.2px;
+    line-height: 1.2;
+    margin: 0 0 10px;
 }
 
 h2 {
-    color: #356b9a;
-    font-weight: normal;
+    font-size: 23px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    margin: 0 0 18px;
+}
+
+h3 {
+    font-size: 18px;
+    font-weight: 500;
+    margin: 20px 0 10px;
+}
+
+h4 {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0 0 8px;
+}
+
+p {
+    margin: 0 0 16px;
+}
+
+a {
+    color: var(--link);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* =========================================
+   NAVIGATION
+   ========================================= */
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 26px;
+    padding: 25px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+nav a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a.active {
+    color: var(--text);
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: var(--link);
+    text-decoration: none;
+}
+
+
+/* =========================================
+   HOMEPAGE
+   ========================================= */
+
+.intro {
+    display: flex;
+    align-items: flex-start;
+    gap: 35px;
+}
+
+.intro-text {
+    flex: 1;
+}
+
+.subtitle {
+    color: var(--muted);
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+.social-links span {
+    color: var(--muted);
+}
+
+.headshot {
+    width: 165px;
+    height: auto;
+    border-radius: 4px;
+}
+
+
+/* =========================================
+   SECTIONS AND GENERAL ENTRIES
+   ========================================= */
+
+section {
+    padding-bottom: 28px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid var(--border);
+}
+
+section:last-child {
+    border-bottom: none;
+}
+
+.page-description {
+    color: var(--muted);
+    margin-top: 15px;
+    margin-bottom: 35px;
+}
+
+.entry {
+    margin-bottom: 20px;
+}
+
+.entry:last-child {
+    margin-bottom: 0;
+}
+
+.entry-title {
+    font-weight: 500;
+}
+
+.entry-description {
+    font-size: 14px;
+    color: var(--muted);
+    margin: 3px 0 0;
+}
+
+.more-link {
+    display: inline-block;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+
+/* =========================================
+   EXPERIENCE
+   ========================================= */
+
+.experience {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.experience strong {
+    font-weight: 500;
+}
+
+.experience p {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 0;
+}
+
+.date {
+    color: var(--muted);
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   PROJECTS AND PUBLICATIONS
+   ========================================= */
+
+.project {
+    padding: 0 0 25px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid var(--border);
+}
+
+.project:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+.project h3 {
+    font-size: 19px;
+    font-weight: 600;
+    margin: 0 0 5px;
+}
+
+.project-meta {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 14px;
+}
+
+.project p:not(.project-meta):not(.entry-description) {
+    font-size: 15px;
+}
+
+.project-image {
+    width: 100%;
+    height: auto;
+    margin: 15px 0;
+    border-radius: 4px;
+}
+
+figure {
+    margin: 20px 0;
+}
+
+figcaption {
+    color: var(--muted);
+    font-size: 13px;
+    text-align: center;
+    margin-top: 8px;
+}
+
+
+/* =========================================
+   COURSES
+   ========================================= */
+
+.course-list {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.course-list li {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.course-code {
+    color: var(--muted);
+    font-size: 13px;
+    margin-right: 8px;
+}
+
+
+/* =========================================
+   TEACHING MATERIALS
+   ========================================= */
+
+.course-materials {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    padding-left: 15px;
+    border-left: 2px solid var(--border);
+}
+
+.course-materials h4 {
+    margin-bottom: 6px;
+}
+
+.resource-list {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0 0;
+}
+
+.resource-list li {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+
+/* =========================================
+   BLOG
+   ========================================= */
+
+.blog-entry {
+    margin-bottom: 25px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid var(--border);
+}
+
+.blog-entry:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.blog-entry h3 {
+    font-size: 19px;
+    font-weight: 600;
+    margin: 0 0 5px;
+}
+
+.blog-entry p:not(.project-meta) {
+    font-size: 15px;
+}
+
+
+/* =========================================
+   FOOTER
+   ========================================= */
+
+footer {
+    border-top: 1px solid var(--border);
+    padding: 20px 0 35px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+/* =========================================
+   MOBILE LAYOUT
+   ========================================= */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 0 22px;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+    main {
+        padding-top: 30px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    .intro {
+        flex-direction: column-reverse;
+        gap: 20px;
+    }
+
+    .headshot {
+        width: 130px;
+    }
+
+    .experience {
+        flex-direction: column;
+        gap: 2px;
+    }
+
+    .project h3,
+    .blog-entry h3 {
+        font-size: 18px;
+    }
+
+    .course-code {
+        display: block;
+    }
+
+    .page-description {
+        margin-bottom: 25px;
+    }
+
 }
