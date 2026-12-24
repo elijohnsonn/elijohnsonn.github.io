@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -102,16 +103,66 @@
                 <h3>Four-Topology MOSbius</h3>
 
                 <p class="project-meta">
-                    IEEE SSCS PICO IC Design Contest | GF180MCU
+                    2026 IEEE SSCS PICO Chipathon | GF180MCU
                 </p>
 
                 <p>
-                    Led a mixed-signal tapeout using open-source EDA
-                    tools. Responsible for system architecture,
-                    chip-level integration, folded-cascode OTA and
-                    common-source amplifier design and layout,
-                    and amplifier verification.
+                    Four-Topology MOSbius is an open-source, programmable
+                    amplifier chip that lets students compare classic
+                    analog topologies on real silicon. It puts a
+                    folded-cascode OTA, a five-transistor OTA, a
+                    telescopic-cascode OTA, and a common-source stage
+                    on one die, with an on-chip scan chain that selects
+                    the topology and sets its sizing from 1× to 4×.
+                    I led the four-person team, defined the system
+                    architecture, designed and laid out the folded-cascode
+                    OTA and common-source stage, built the verification
+                    testbenches for all four amplifiers, and led
+                    chip-level integration. Based on Professor Peter
+                    Kinget's MOSbius platform, the chip was designed
+                    in GF180MCU with open-source tools through the
+                    2026 IEEE SSCS PICO Chipathon. It has been submitted
+                    for fabrication, and I will lead bring-up and
+                    characterization when silicon arrives, expected
+                    in Spring 2027.
                 </p>
+
+                <div class="project-gallery">
+
+                    <figure>
+
+                        <a href="assets/images/mosbius-1.png"
+                           target="_blank" rel="noopener noreferrer">
+
+                            <img src="assets/images/mosbius-1.png"
+                                 alt="Final Four-Topology MOSbius chip layout">
+
+                        </a>
+
+                        <figcaption>
+                            Figure 1. Final chip layout.
+                        </figcaption>
+
+                    </figure>
+
+
+                    <figure>
+
+                        <a href="assets/images/mosbius-2.png"
+                           target="_blank" rel="noopener noreferrer">
+
+                            <img src="assets/images/mosbius-2.png"
+                                 alt="Programmable folded-cascode OTA">
+
+                        </a>
+
+                        <figcaption>
+                            Figure 2. Programmable folded-cascode OTA.
+                        </figcaption>
+
+                    </figure>
+
+                </div>
 
             </article>
 
@@ -125,15 +176,16 @@
                 </p>
 
                 <p>
-                    A 60 GHz direct-conversion receiver in 90 nm CMOS, 
-                    comprising an LNA, mixer, VCO, LO buffer, and baseband amplifier. 
-                    In simulation, it achieves 32.1 dB of gain and a noise figure of 
-                    7.1 dB while consuming 38.4 mW. I designed the two-stage 
-                    LNA (11.3 dB gain, 2.4 dB NF, −27.6 dB S11), 
-                    its inductors using EM simulation in ADS Momentum, 
-                    and the inverter-based baseband amplifier. I also created the layout 
-                    floorplans for the individual blocks and full receiver, and designed 
-                    a 100 µA beta-multiplier current reference with a start-up circuit.
+                    A 60 GHz direct-conversion receiver in 90 nm CMOS,
+                    designed as part of a team, achieving 32.1 dB of gain
+                    and a noise figure of at most 7.1 dB while consuming
+                    38.4 mW in simulation. I designed the two-stage LNA
+                    (11.3 dB gain, 2.4 dB NF, and S<sub>11</sub> of −27.6 dB),
+                    its EM-simulated inductors in ADS Momentum, the
+                    inverter-based baseband amplifier, and a 100 µA
+                    beta-multiplier current reference with a start-up
+                    circuit. I also created the layout floorplans
+                    for each block and the full receiver.
                 </p>
 
                 <div class="project-gallery">
@@ -292,7 +344,6 @@
     <footer>
         <p>&copy; 2026 Elijah Johnson</p>
     </footer>
-
 </body>
 
 </html>
