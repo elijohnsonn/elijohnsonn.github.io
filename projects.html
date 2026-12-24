@@ -14,6 +14,7 @@
     <nav>
         <a href="index.html">Home</a>
         <a href="projects.html" class="active">Projects</a>
+        <a href="experience.html">Experience</a>
         <a href="courses.html">Courses</a>
         <a href="teaching.html">Teaching</a>
         <a href="assets/Johnson_Elijah_Full_CV.pdf" target="_blank" rel="noopener noreferrer">CV</a>
@@ -25,85 +26,113 @@
         <h1>Projects</h1>
 
         <p class="page-description">
-            Selected research and circuit design projects.
+            Selected circuit design projects.
         </p>
 
-
-        <!-- RESEARCH -->
-
         <section>
 
-            <h2>Research</h2>
+            <article class="project" id="pll">
 
-            <article class="project" id="neutron-detector">
-
-                <h3>Neutron Detector Readout Electronics</h3>
+                <h3>Phase-Locked Loop (PLL)</h3>
 
                 <p class="project-meta">
-                    Columbia Laboratory for Unconventional Electronics | 2025 – Present
+                    GF180MCU | In Progress
                 </p>
 
                 <p>
-                    Designed a low-noise analog front end incorporating
-                    a charge-sensitive preamplifier, semi-Gaussian pulse
-                    shaping, and pole-zero cancellation. Responsible for
-                    architecture, simulation, PCB layout, assembly,
-                    and experimental validation.
+                    Design of a phase-locked loop in the GlobalFoundries
+                    180 nm CMOS process using open-source electronic
+                    design automation tools, including Xschem and ngspice.
                 </p>
 
             </article>
 
 
-            <article class="project" id="radiation-detector">
+            <article class="project" id="adc">
 
-                <h3>Front-End Circuits for Radiation Detectors</h3>
+                <h3>Analog-to-Digital Converter (ADC)</h3>
 
                 <p class="project-meta">
-                    Brookhaven National Laboratory | Summer 2025
+                    SkyWater 130 nm CMOS | In Progress
                 </p>
 
                 <p>
-                    Recreated and validated the analog front end of a
-                    radiation-detection electronic-photonic integrated
-                    circuit. Designed a temperature- and supply-independent
-                    10–30 nA current reference.
+                    Design of an analog-to-digital converter in the
+                    SkyWater 130 nm CMOS process using Cadence Virtuoso.
                 </p>
 
             </article>
 
 
-            <article class="project" id="hyperpixel">
+            <article class="project" id="60ghz-receiver">
 
-                <h3>Sub-Micron Binary HyperPixel Sensor</h3>
+                <h3>60 GHz Direct-Conversion Receiver Front End</h3>
 
                 <p class="project-meta">
-                    University of Tennessee, Knoxville | NSF REU | Summer 2024
+                    Millimeter-Wave IC Design | 90 nm CMOS | Fall 2026
                 </p>
 
                 <p>
-                    Performed circuit and device simulations in HSPICE
-                    and integrated circuit layout in Cadence Virtuoso.
-                    Investigated HyperFET and memristor device
-                    characteristics for pixel sensor applications.
+                    A 60 GHz direct-conversion receiver in 90 nm CMOS,
+                    containing an LNA, VCO, LO buffer, mixer, and
+                    baseband amplifier. Designed as part of a team,
+                    the receiver achieves 32.1 dB of gain and a noise
+                    figure of at most 7.1 dB while consuming 38.4 mW
+                    in simulation. I designed the two-stage LNA
+                    (11.3 dB gain, 2.4 dB NF, and S<sub>11</sub> of −27.6 dB),
+                    its EM-simulated inductors in ADS Momentum, the
+                    inverter-based baseband amplifier, and a 100 µA
+                    beta-multiplier current reference with a start-up
+                    circuit. I also created the layout floorplans
+                    for each block and the full receiver.
                 </p>
+
+                <div class="project-gallery">
+
+                    <figure>
+
+                        <a href="assets/images/receiver-1.png"
+                           target="_blank" rel="noopener noreferrer">
+
+                            <img src="assets/images/receiver-1.png"
+                                 alt="Two-stage LNA schematic">
+
+                        </a>
+
+                        <figcaption>
+                            Figure 1. LNA schematic.
+                        </figcaption>
+
+                    </figure>
+
+
+                    <figure>
+
+                        <a href="assets/images/receiver-2.png"
+                           target="_blank" rel="noopener noreferrer">
+
+                            <img src="assets/images/receiver-2.png"
+                                 alt="Simulated LNA S-parameters">
+
+                        </a>
+
+                        <figcaption>
+                            Figure 2. Simulated LNA S-parameters.
+                        </figcaption>
+
+                    </figure>
+
+                </div>
 
             </article>
 
-        </section>
-
-
-        <!-- CIRCUIT DESIGN PROJECTS -->
-
-        <section>
-
-            <h2>Circuit Design Projects</h2>
 
             <article class="project" id="mosbius">
 
                 <h3>Four-Topology MOSbius</h3>
 
                 <p class="project-meta">
-                    2026 IEEE SSCS PICO Chipathon | GF180MCU
+                    2026 IEEE SSCS PICO Chipathon | GF180MCU | Summer 2026
                 </p>
 
                 <p>
@@ -167,100 +196,46 @@
             </article>
 
 
-            <article class="project" id="60ghz-receiver">
-
-                <h3>60 GHz Direct-Conversion Receiver Front End</h3>
-
-                <p class="project-meta">
-                    Millimeter-Wave IC Design | 90 nm CMOS
-                </p>
-
-                <p>
-                    A 60 GHz direct-conversion receiver in 90 nm CMOS,
-                    designed as part of a team, achieving 32.1 dB of gain
-                    and a noise figure of at most 7.1 dB while consuming
-                    38.4 mW in simulation. I designed the two-stage LNA
-                    (11.3 dB gain, 2.4 dB NF, and S<sub>11</sub> of −27.6 dB),
-                    its EM-simulated inductors in ADS Momentum, the
-                    inverter-based baseband amplifier, and a 100 µA
-                    beta-multiplier current reference with a start-up
-                    circuit. I also created the layout floorplans
-                    for each block and the full receiver.
-                </p>
-
-                <div class="project-gallery">
-
-                    <figure>
-
-                        <a href="assets/images/receiver-1.png"
-                           target="_blank" rel="noopener noreferrer">
-
-                            <img src="assets/images/receiver-1.png"
-                                 alt="Two-stage LNA schematic">
-
-                        </a>
-
-                        <figcaption>
-                            Figure 1. LNA schematic.
-                        </figcaption>
-
-                    </figure>
-
-
-                    <figure>
-
-                        <a href="assets/images/receiver-2.png"
-                           target="_blank" rel="noopener noreferrer">
-
-                            <img src="assets/images/receiver-2.png"
-                                 alt="Simulated LNA S-parameters">
-
-                        </a>
-
-                        <figcaption>
-                            Figure 2. Simulated LNA S-parameters.
-                        </figcaption>
-
-                    </figure>
-
-                </div>
-
-            </article>
-
-
             <article class="project" id="switched-capacitor">
 
                 <h3>Fully Differential Switched-Capacitor Amplifier</h3>
 
                 <p class="project-meta">
-                    Advanced Analog Integrated Circuits | 180 nm CMOS
+                    Advanced Analog Integrated Circuits | 180 nm CMOS | Spring 2026
                 </p>
 
                 <p>
-                    Designed a switched-capacitor sample-and-hold
-                    amplifier with a nominal closed-loop gain of two,
-                    including a folded-cascode OTA, common-mode
-                    feedback amplifier, biasing network,
-                    and sampling circuitry.
+                    A gain-of-2 residue amplifier for a 1.5-bit/stage
+                    pipelined ADC, designed in 180 nm CMOS for 16 MHz
+                    sampling and 7-bit resolution from a 1.8 V supply.
+                    I designed a single-stage folded-cascode OTA using
+                    the g<sub>m</sub>/I<sub>D</sub> methodology, along
+                    with its bias network, a dedicated common-mode
+                    feedback loop, and transmission-gate switches
+                    sized to meet noise and settling limits.
+                    In simulation, the OTA achieves 59.5 dB of DC gain,
+                    with a closed-loop bandwidth of 30 MHz and a
+                    closed-loop phase margin of 70°. The full system
+                    settles in approximately 13 ns, within its 15 ns
+                    settling window, and the design consumes 1.8 mW.
                 </p>
 
-            </article>
+                <figure>
 
+                    <a href="assets/images/switched-capacitor-1.png"
+                       target="_blank" rel="noopener noreferrer">
 
-            <article class="project" id="two-stage-ota">
+                        <img class="project-image"
+                             src="assets/images/switched-capacitor-1.png"
+                             alt="Top-level diagram of the fully differential switched-capacitor residue amplifier">
 
-                <h3>Two-Stage Miller-Compensated OTA</h3>
+                    </a>
 
-                <p class="project-meta">
-                    Analog Electronic Circuits | 250 nm CMOS
-                </p>
+                    <figcaption>
+                        Figure 1. Top-level diagram of the switched-capacitor residue amplifier.
+                    </figcaption>
 
-                <p>
-                    Designed a two-stage OTA with a current
-                    mirror-loaded differential pair and common-source
-                    second stage. Implemented Miller compensation
-                    with a nulling resistor.
-                </p>
+                </figure>
 
             </article>
 
@@ -270,69 +245,129 @@
                 <h3>1 MHz Class-D AM Transmitter</h3>
 
                 <p class="project-meta">
-                    Communication Circuits | Discrete Electronics
+                    Communication Circuits | Discrete Electronics | Spring 2026
                 </p>
 
                 <p>
-                    Designed a supply-side modulated AM transmitter,
-                    including a Class-D power amplifier, RF driver,
-                    and tuned RLC band-pass filter.
+                    This transmitter modulates the supply of a Class-D
+                    power stage to transmit voiceband audio on a 1 MHz
+                    carrier. The full signal chain, designed in Cadence
+                    Virtuoso, includes a common-emitter BJT driver,
+                    a Class-D amplifier built from paralleled CD4007
+                    MOSFETs, transformer-coupled supply modulation,
+                    and an RLC band-pass filter driving a 500 Ω antenna
+                    load. A loading resistor at the audio transformer
+                    sets the modulation depth to approximately 70%
+                    at 1 kHz. In simulation, the transmitter achieves
+                    8.9% total harmonic distortion at 1 kHz, a 157 kHz
+                    output bandwidth, and more than 32 dB of out-of-band
+                    attenuation, exceeding the project's 20 dB
+                    FCC-based target.
                 </p>
+
+                <div class="project-gallery">
+
+                    <figure>
+
+                        <a href="assets/images/am-transmitter-1.png"
+                           target="_blank" rel="noopener noreferrer">
+
+                            <img src="assets/images/am-transmitter-1.png"
+                                 alt="Class-D AM transmitter circuit design">
+
+                        </a>
+
+                        <figcaption>
+                            Figure 1. Class-D AM transmitter design.
+                        </figcaption>
+
+                    </figure>
+
+
+                    <figure>
+
+                        <a href="assets/images/am-transmitter-2.png"
+                           target="_blank" rel="noopener noreferrer">
+
+                            <img src="assets/images/am-transmitter-2.png"
+                                 alt="Amplitude-modulated transmitter output waveform">
+
+                        </a>
+
+                        <figcaption>
+                            Figure 2. Amplitude-modulated output waveform.
+                        </figcaption>
+
+                    </figure>
+
+                </div>
 
             </article>
 
-        </section>
 
+            <article class="project" id="two-stage-ota">
 
-        <!-- PUBLICATIONS -->
+                <h3>Two-Stage Miller-Compensated OTA</h3>
 
-        <section>
-
-            <h2>Publications</h2>
-
-            <article class="project">
-
-                <p>
-                    <strong>E. Johnson</strong>, M. Drucker,
-                    M. Garcia, and S. Li,
-                    “A Programmable Four-Topology Amplifier Chip
-                    for Analog Education,”
-                    <em>IEEE MIT Undergraduate Research Technology
-                    Conference (URTC)</em>, 2026.
+                <p class="project-meta">
+                    Analog Electronic Circuits | 250 nm CMOS | Fall 2025
                 </p>
 
-            </article>
-
-
-            <article class="project">
-
                 <p>
-                    <strong>E. Johnson</strong> and G. Deptuch,
-                    “Front-End Circuits for Opto-Electrical
-                    Readouts of Radiation Detectors,”
-                    <em>IEEE MIT Undergraduate Research Technology
-                    Conference (URTC)</em>, 2025.
+                    This amplifier buffers and amplifies on-chip voltages
+                    by a factor of 10 to drive an oscilloscope input,
+                    modeled as 1 MΩ in parallel with 20 pF. The two-stage
+                    OTA, designed in 250 nm CMOS using the
+                    g<sub>m</sub>/I<sub>D</sub> methodology, pairs an
+                    NMOS differential input stage and current-mirror
+                    load with a PMOS common-source output stage.
+                    A Miller compensation capacitor and series nulling
+                    resistor stabilize the feedback loop. In simulation,
+                    the amplifier achieves approximately 79 dB of
+                    open-loop gain and a 9.1 MHz unity-gain frequency.
+                    At a closed-loop gain of 10, it achieves a bandwidth
+                    of 0.89 MHz and a phase margin of 88°. The amplifier
+                    settles to within 1% in 0.8–1.5 µs with no overshoot
+                    and draws 446 µA, approximately half of its
+                    900 µA current budget.
                 </p>
 
-            </article>
+                <div class="project-gallery">
+
+                    <figure>
+
+                        <a href="assets/images/two-stage-ota-1.png"
+                           target="_blank" rel="noopener noreferrer">
+
+                            <img src="assets/images/two-stage-ota-1.png"
+                                 alt="Two-stage Miller-compensated OTA schematic">
+
+                        </a>
+
+                        <figcaption>
+                            Figure 1. Two-stage Miller-compensated OTA schematic.
+                        </figcaption>
+
+                    </figure>
 
 
-            <article class="project">
+                    <figure>
 
-                <p>
-                    M. R. I. Udoy, M. M. Islam,
-                    <strong>E. Johnson</strong>, et al.,
-                    “In-pixel foreground and contrast enhancement
-                    circuits with customizable mapping,”
-                    <em>Scientific Reports</em>,
-                    vol. 15, article 3488, 2025.
-                </p>
+                        <a href="assets/images/two-stage-ota-2.png"
+                           target="_blank" rel="noopener noreferrer">
 
-                <a class="more-link"
-                   href="https://doi.org/10.1038/s41598-025-87965-x"
-                   target="_blank" rel="noopener noreferrer">
-                    View publication &rarr;
-                </a>
+                            <img src="assets/images/two-stage-ota-2.png"
+                                 alt="Simulated open-loop magnitude and phase response of the two-stage OTA">
+
+                        </a>
+
+                        <figcaption>
+                            Figure 2. Simulated open-loop magnitude and phase response.
+                        </figcaption>
+
+                    </figure>
+
+                </div>
 
             </article>
 
@@ -340,10 +375,10 @@
 
     </main>
 
-
     <footer>
         <p>&copy; 2026 Elijah Johnson</p>
     </footer>
+
 </body>
 
 </html>
